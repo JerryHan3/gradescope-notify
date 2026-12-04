@@ -69,6 +69,14 @@
       "course": "EE140 (2026-2027-1 term)",
       "dueDate": "20261204T235900Z",
       "lateDueDate": "20261204T120000Z",
+      "link": "https://www.gradescope.com/courses/1400619/assignments/9121116/submissions/453584786",
+      "submitted": true
+    },
+    {
+      "title": "hw10",
+      "course": "EE140 (2026-2027-1 term)",
+      "dueDate": "20261211T235900Z",
+      "lateDueDate": "20261204T065900Z",
       "link": "https://www.gradescope.com/courses/1400619",
       "submitted": true
     }
